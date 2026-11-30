@@ -77,6 +77,9 @@ Asking an LLM to write a pathfinding Cypher query directly over tens of thousand
 
 To solve these challenges without hardcoding domain logic, I designed a **multi-node state machine in LangGraph** backed by a **Two-Tier Neo4j Knowledge Graph**.
 
+Here is a basic diagram that shows how some of its core elements work:
+<img width="712" height="822" alt="agentnet drawio" src="https://github.com/user-attachments/assets/870dc753-5101-4cf8-b45d-98be7278f971" />
+
 ### Step 1: Designing the Two-Tier Knowledge Graph & Vector Store
 
 In Neo4j, I enforced a strict schema rule splitting nodes into two connected layers linked by `[:INSTANCIATED_FROM]` relationships:
